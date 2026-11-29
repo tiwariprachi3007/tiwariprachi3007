@@ -37,34 +37,38 @@ I'm a Computer Science student who learns best by building — turning concepts 
 <tr>
 <td width="50%">
 
-### 🌊 [Marine Debris Detection](https://github.com/Harshcodes04/Debris-Detection)
-Smart India Hackathon 2026 project — an AI-based system that detects underwater marine debris and anomalies from side-scan sonar imagery.
+### 🌉 [PlaceBridge](https://github.com/tiwariprachi3007/PlaceBridge-Placement-Portal)
 
-`Python` `AI/ML` `Sonar Imagery`
+A C++-based Campus Placement Management System designed to manage placement-related activities using object-oriented programming concepts.
+
+`C++` `OOP`
 
 </td>
 <td width="50%">
 
-### 🌉 [PlaceBridge](https://github.com/tiwariprachi3007/PlaceBridge)
-A C++ project built around solid object-oriented programming principles and structured, project-based learning.
+### 🌊 [Marine Debris Detection](https://github.com/tiwariprachi3007/Debris-Detection)
 
-`C++` `OOP`
+A Smart India Hackathon 2026 team project focused on marine debris detection, exploring technology-driven solutions for environmental challenges.
+
+`Python` `AI/ML` `Team Project` `Hackathon`
 
 </td>
 </tr>
 <tr>
 <td width="50%">
 
-### 🛍️ [Myntra Clone](https://github.com/tiwariprachi3007/Myntra-Clone)
-A frontend e-commerce interface recreated from scratch to practice real-world, responsive web development.
+### 🎮 [WordBridge](https://github.com/tiwariprachi3007/_WordBridge)
 
-`HTML` `CSS` `JavaScript`
+A word-based game developed in C, implementing problem-solving and Data Structures & Algorithms concepts.
+
+`C` `DSA`
 
 </td>
 <td width="50%">
 
-### 🎮 [Tic Tac Toe Web](https://github.com/tiwariprachi3007/Tic-Tac-Toe-Web)
-A browser-based take on the classic game, built to sharpen DOM manipulation and JS logic.
+### 🛍️ [Myntra Clone](https://github.com/tiwariprachi3007/Myntra-Clone)
+
+A frontend e-commerce website inspired by Myntra, built to practice web development and create an interactive shopping experience.
 
 `HTML` `CSS` `JavaScript`
 
@@ -116,3 +120,4 @@ A browser-based take on the classic game, built to sharpen DOM manipulation and 
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:0891b2,50:1e3a8a,100:0f172a" width="100%"/>
+
