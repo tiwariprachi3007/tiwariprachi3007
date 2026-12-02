@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=Prachi%20Tiwari&fontSize=48&fontColor=E2E8F0&fontAlignY=38&animation=fadeIn&color=0:020617,50:0f172a,100:164e63" width="100%"/>
 
@@ -45,40 +45,53 @@ Currently exploring the world of programming one project at a time — from unde
 <tr>
 <td width="50%" valign="top">
 
-### [PlaceBridge](https://github.com/tiwariprachi3007/PlaceBridge-Placement-Portal)
+### [APEX Flock Simulator](https://github.com/tiwariprachi3007/APEX-Flock-Simulator)
 
-A campus placement management system built in C++, applying object-oriented programming concepts to a real-world placement workflow.
+Explore my project and its implementation on GitHub.
 
 **Stack**
 
-`C++` · `OOP`
+`See Repository`
 
 </td>
 <td width="50%" valign="top">
 
-### [Marine Debris Detection](https://github.com/tiwariprachi3007/Debris-Detection)
+### [PlaceBridge](https://github.com/tiwariprachi3007/PlaceBridge-Placement-Portal)
 
-A team project developed for Smart India Hackathon 2026, focused on exploring tech-driven approaches to marine debris detection.
+A C++ Qt-based campus placement management system applying object-oriented programming concepts to a real-world workflow.
 
 **Stack**
 
-`Python` · `AI/ML` · `Hackathon`
+`C++` · `OOP` · `Qt`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### [WordBridge](https://github.com/tiwariprachi3007/_WordBridge)
+### [Marine Debris Detection](https://github.com/tiwariprachi3007/Debris-Detection)
 
-A word-based game developed in C, built around logic, problem-solving, and DSA concepts.
+A Smart India Hackathon 2026 team project exploring technology-driven approaches to underwater marine debris detection using Side-Scan Sonar.
 
 **Stack**
 
-`C` · `DSA`
+`Python` · `AI/ML`
 
 </td>
 <td width="50%" valign="top">
+
+### [WordBridge](https://github.com/tiwariprachi3007/_WordBridge)
+
+A word-based game developed in C, using BFS and data structures to implement word transformation logic.
+
+**Stack**
+
+`C` · `DSA` · `BFS`
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
 ### [Myntra Clone](https://github.com/tiwariprachi3007/Myntra-Clone)
 
@@ -104,8 +117,6 @@ A frontend recreation of an e-commerce experience, exploring layouts, styling, a
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=tiwariprachi3007&theme=github_dark" width="49%"/>
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=tiwariprachi3007&theme=github_dark" width="49%"/>
-
-<img src="https://streak-stats.demolab.com?user=tiwariprachi3007&hide_border=true&background=0D1117&ring=0891B2&fire=22D3EE&currStreakLabel=22D3EE&sideLabels=94A3B8&dates=64748B&stroke=1E293B&currStreakNum=E2E8F0&sideNums=E2E8F0" width="70%"/>
 
 </div>
 
